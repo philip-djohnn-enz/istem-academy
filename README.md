@@ -2,7 +2,7 @@
 
 International exam tutoring in Cambodia: GCSE, IGCSE, O Level, AS Level, A Level, IB and AP, plus Math Olympiad training and Science classes from Kindergarten to Grade 12.
 
-Live: https://philip-djohnn-enz.github.io/istem-acedemy/ and https://petit-genie-academy.vercel.app
+Live: https://philip-djohnn-enz.github.io/istem-academy/ and https://petit-genie-academy.vercel.app
 
 ## Open it
 Double-click `index.html`. No build step and no install needed.
