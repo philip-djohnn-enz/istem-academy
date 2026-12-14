@@ -5,7 +5,7 @@
 const ACADEMY = {
   name: "iSTEM Academy",
   phone: "+855 71 511 5979",
-  telegram: "istemacedemy",            // enrolments arrive in this Telegram chat
+  telegram: "istemacademy",            // enrolments arrive in this Telegram chat
   email: "",                           // TODO: your real email. Left empty, the email row is hidden
   hours: "Mon–Sun · 08:00–22:00", hoursKm: "ថ្ងៃច័ន្ទ–ថ្ងៃអាទិត្យ · ម៉ោង ៨:០០–២២:០០",
   facebook: "",                        // TODO: full Facebook page link. Left empty, the icon is hidden
