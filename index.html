@@ -58,9 +58,10 @@
         </ul>
       </div>
 
-      <div class="hero-visual reveal">
-        <div class="hero-photo glass">
-          <img src="https://images.unsplash.com/photo-1598981457915-aea220950616?auto=format&fit=crop&w=900&q=75" alt="Student writing at a desk in a classroom" />
+      <div class="hero-visual has-art reveal">
+        <div class="hero-photo hero-art glass">
+          <span class="art-bubble">35 × 35 = ?</span>
+          <img src="assets/char-duo.png" alt="iSTEM teacher and student, hand-drawn" width="600" height="599" />
         </div>
         <div class="glass float-card f1">
           <span class="fc-icon green"><i data-lucide="award"></i></span>
@@ -384,7 +385,10 @@
         <div class="perk glass reveal"><span class="fc-icon gold"><i data-lucide="gift"></i></span><div><strong data-i18n="price.trial.t">No payment until you're happy with your tutor</strong><p data-i18n="price.trial.d">Try a lesson with your tutor before you pay anything.</p></div></div>
         <div class="perk glass reveal"><span class="fc-icon green"><i data-lucide="send"></i></span><div><strong data-i18n="price.ask.t">Ask for prices on Telegram</strong><p><span data-i18n="price.ask.d">Send your programme and subject to</span> <a class="footerTg" href="#" target="_blank" rel="noopener"></a></p></div></div>
       </div>
-      <div class="price-cta reveal"><a href="#contact" class="btn btn-primary" data-i18n="price.cta">Book your free trial class</a></div>
+      <div class="price-cta trial-art reveal">
+        <img src="assets/char-teacher.png" alt="" width="262" height="600" loading="lazy" />
+        <a href="#contact" class="btn btn-primary" data-i18n="price.cta">Book your free trial class</a>
+      </div>
     </section>
 
     <!-- ===== FAQ ===== -->
@@ -481,6 +485,11 @@
   </footer>
 
   <!-- ===== Floating booking button ===== -->
+  <nav class="mbar" id="mbar" aria-label="Quick contact">
+    <a href="#" id="mbarMsg" class="mbar-item" target="_blank" rel="noopener"><i data-lucide="message-circle"></i><span>Messenger</span></a>
+    <a href="#" id="mbarTg" class="mbar-item" target="_blank" rel="noopener"><i data-lucide="send"></i><span>Telegram</span></a>
+    <a href="#contact" id="mbarBook" class="mbar-item mbar-book"><i data-lucide="calendar-check"></i><span data-i18n="mbar.book">Book free trial</span></a>
+  </nav>
   <div class="fab" id="fab">
     <div class="fab-menu" id="fabMenu" role="menu" aria-hidden="true">
       <a href="#contact" class="fab-item" id="fabForm" role="menuitem"><span class="fab-ic green"><i data-lucide="clipboard-list"></i></span><span><strong data-i18n="fab.form.t">Booking form</strong><small data-i18n="fab.form.d">1 minute · free trial class</small></span></a>
