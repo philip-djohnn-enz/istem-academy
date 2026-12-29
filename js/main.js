@@ -136,6 +136,8 @@ document.addEventListener("DOMContentLoaded", () => {
   setupReveal();
   setupFab();
   setupMbar();
+  setupTrick();
+  setupFinder();
   if (window.lucide) lucide.createIcons();
 });
 
@@ -151,5 +153,33 @@ function setupMbar() {
   $("#mbarBook").addEventListener("click", () => {
     const sel = document.querySelector('#enrollForm [name="name"], #enrollForm input');
     setTimeout(() => sel && sel.focus({ preventScroll: true }), 600);
+  });
+}
+
+/* ---------- 35 x 35 trick ---------- */
+function setupTrick() {
+  const btn = $("#trickBtn"), card = $("#trickCard");
+  if (!btn || !card) return;
+  btn.addEventListener("click", () => {
+    const open = !btn.classList.contains("open");
+    btn.classList.toggle("open", open);
+    btn.setAttribute("aria-expanded", open);
+    card.hidden = !open;
+  });
+}
+
+/* ---------- Choose by grade ---------- */
+function setupFinder() {
+  const tabs = document.querySelectorAll(".fin-tab");
+  if (!tabs.length) return;
+  let grade = "Kindergarten";
+  tabs.forEach(t => t.addEventListener("click", () => {
+    tabs.forEach(x => { x.classList.toggle("active", x === t); x.setAttribute("aria-selected", x === t); });
+    document.querySelectorAll(".fin-panel").forEach(p => p.classList.toggle("active", p.dataset.fin === t.dataset.fin));
+    grade = t.dataset.grade;
+  }));
+  $("#finBook").addEventListener("click", () => {
+    const sel = document.querySelector('#enrollForm [name="grade"]');
+    if (sel) sel.value = grade;
   });
 }

@@ -27,6 +27,7 @@
       <img src="assets/logo.png" alt="iSTEM Academy" height="44" />
     </a>
     <nav class="nav-links" id="navLinks">
+      <a href="#finder" data-i18n="nav.finder">By grade</a>
       <a href="#programmes" data-i18n="nav.programmes">Programmes</a>
       <a href="#pathway" data-i18n="nav.pathway">Pathways</a>
       <a href="#olympiad" data-i18n="nav.olympiad">Olympiad</a>
@@ -60,7 +61,17 @@
 
       <div class="hero-visual has-art reveal">
         <div class="hero-photo hero-art glass">
-          <span class="art-bubble">35 × 35 = ?</span>
+          <button type="button" class="art-bubble" id="trickBtn" aria-expanded="false" aria-controls="trickCard"><span class="tq">35 × 35 = ?</span><span class="ta">35 × 35 = 1,225</span></button>
+          <span class="tap-hint" data-i18n="trick.hint">Tap to see the trick</span>
+          <div class="trick-card glass" id="trickCard" hidden>
+            <strong data-i18n="trick.t">The 10-second trick</strong>
+            <ol>
+              <li><span data-i18n="trick.s1">Take the first digit and multiply it by the next number:</span> <b>3 × 4 = 12</b></li>
+              <li><span data-i18n="trick.s2">Write 25 at the end:</span> <b>12 | 25 → 1,225</b></li>
+            </ol>
+            <small data-i18n="trick.note">Works for any number ending in 5, like 45 × 45 = 2,025.</small>
+            <a href="#contact" class="btn btn-primary btn-sm" data-i18n="trick.cta">Learn more tricks: book a free trial</a>
+          </div>
           <img src="assets/char-duo.png" alt="iSTEM teacher and student, hand-drawn" width="600" height="599" />
         </div>
         <div class="glass float-card f1">
@@ -75,6 +86,46 @@
           <span class="fc-icon navy"><i data-lucide="globe-2"></i></span>
           <div><strong data-i18n="hero.f3t">Exams &amp; olympiads</strong><small data-i18n="hero.f3d">British, IB and American exams</small></div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===== Choose by grade ===== -->
+    <section id="finder" class="section finder-section">
+      <div class="section-head reveal">
+        <p class="eyebrow" data-i18n="fin.eyebrow">Find the right class</p>
+        <h2 data-i18n="fin.title">Choose your child's grade</h2>
+        <p data-i18n="fin.lead">Not sure what IGCSE or AP means? Pick a grade and we'll show the classes that fit.</p>
+      </div>
+      <div class="finder glass reveal">
+        <div class="fin-tabs" role="tablist">
+          <button class="fin-tab active" role="tab" data-fin="k" data-grade="Kindergarten" aria-selected="true"><i data-lucide="baby"></i><span data-i18n="fin.k">Kindergarten</span></button>
+          <button class="fin-tab" role="tab" data-fin="p" data-grade="Grade 1" aria-selected="false"><i data-lucide="backpack"></i><span data-i18n="fin.p">Grades 1–6</span></button>
+          <button class="fin-tab" role="tab" data-fin="m" data-grade="Grade 7" aria-selected="false"><i data-lucide="school"></i><span data-i18n="fin.m">Grades 7–9</span></button>
+          <button class="fin-tab" role="tab" data-fin="h" data-grade="Grade 10" aria-selected="false"><i data-lucide="graduation-cap"></i><span data-i18n="fin.h">Grades 10–12</span></button>
+        </div>
+        <div class="fin-panel active" data-fin="k">
+          <a href="#science" class="fin-item"><i data-lucide="sprout"></i><span><strong data-i18n="fin.k1t">Discover science</strong><small data-i18n="fin.k1d">Simple experiments about animals, plants and the world around us</small></span></a>
+          <a href="#olympiad" class="fin-item"><i data-lucide="lightbulb"></i><span><strong data-i18n="fin.k2t">Early maths and puzzles</strong><small data-i18n="fin.k2d">Counting, shapes and logic games that build a love of maths</small></span></a>
+          <a href="#english" class="fin-item"><i data-lucide="message-circle"></i><span><strong data-i18n="fin.e1t">Tailored English</strong><small data-i18n="fin.k3d">First English words through songs, stories and play</small></span></a>
+        </div>
+        <div class="fin-panel" data-fin="p">
+          <a href="#olympiad" class="fin-item"><i data-lucide="trophy"></i><span><strong data-i18n="fin.p1t">Maths olympiads</strong><small data-i18n="fin.p1d">SASMO, SEAMO, Kangaroo, SMGF and Bebras puzzles</small></span></a>
+          <a href="#science" class="fin-item"><i data-lucide="sprout"></i><span><strong data-i18n="fin.p2t">Science classes</strong><small data-i18n="fin.p2d">Hands-on science, then strong foundations from Grade 6</small></span></a>
+          <a href="#english" class="fin-item"><i data-lucide="message-circle"></i><span><strong data-i18n="fin.e1t">Tailored English</strong><small data-i18n="fin.p3d">Reading, speaking and confidence at your child's level</small></span></a>
+        </div>
+        <div class="fin-panel" data-fin="m">
+          <a href="#science" class="fin-item"><i data-lucide="flask-conical"></i><span><strong data-i18n="fin.m1t">Physics, Chemistry and Biology</strong><small data-i18n="fin.m1d">Strong foundations and lab skills before the exam years</small></span></a>
+          <a href="#olympiad" class="fin-item"><i data-lucide="trophy"></i><span><strong data-i18n="fin.m2t">Olympiads</strong><small data-i18n="fin.m2d">AMC 8, SASMO, VIJSO and JCCO for maths and science</small></span></a>
+          <a href="#pathway" class="fin-item"><i data-lucide="book-open"></i><span><strong data-i18n="fin.m3t">Get ready for IGCSE, GCSE or O Level</strong><small data-i18n="fin.m3d">We help you pick the right programme and start early</small></span></a>
+          <a href="#english" class="fin-item"><i data-lucide="message-circle"></i><span><strong data-i18n="fin.e1t">Tailored English</strong><small data-i18n="fin.m4d">Academic English for exams and school</small></span></a>
+        </div>
+        <div class="fin-panel" data-fin="h">
+          <a href="#programmes" class="fin-item"><i data-lucide="graduation-cap"></i><span><strong data-i18n="fin.h1t">IGCSE, GCSE and O Level</strong><small data-i18n="fin.h1d">Grades 10–11 exam preparation with past papers</small></span></a>
+          <a href="#programmes" class="fin-item"><i data-lucide="award"></i><span><strong data-i18n="fin.h2t">AS and A Level, IB, AP</strong><small data-i18n="fin.h2d">Grades 11–12, for university entry around the world</small></span></a>
+          <a href="#science" class="fin-item"><i data-lucide="atom"></i><span><strong data-i18n="fin.h3t">Exam-ready sciences</strong><small data-i18n="fin.h3d">Physics, Chemistry and Biology, plus the national exam</small></span></a>
+          <a href="#olympiad" class="fin-item"><i data-lucide="trophy"></i><span><strong data-i18n="fin.h4t">AMC 10/12 and science olympiads</strong><small data-i18n="fin.h4d">Stand out on university applications</small></span></a>
+        </div>
+        <div class="fin-cta"><a href="#contact" class="btn btn-primary" id="finBook"><i data-lucide="calendar-check"></i> <span data-i18n="fin.cta">Book a free trial for this grade</span></a></div>
       </div>
     </section>
 
@@ -505,7 +556,7 @@
   <div class="toast" id="toast" role="status"></div>
 
   <!-- Open source: Lucide icons (ISC licence) -->
-  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+  <script src="js/icons.js"></script>
   <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
