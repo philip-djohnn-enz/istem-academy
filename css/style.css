@@ -167,6 +167,7 @@ html[lang="km"] .hero h1 { line-height: 1.35; letter-spacing: 0; }
 .mbar { display: none; }
 @media (max-width: 760px) {
   .mbar { display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: .45rem; position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: .55rem .6rem calc(.55rem + env(safe-area-inset-bottom)); background: rgba(255,255,255,.9); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); border-top: 1px solid rgba(30,58,95,.1); box-shadow: 0 -8px 30px rgba(18,38,63,.12); }
+  .mbar.no-msg { grid-template-columns: 1fr 1.6fr; }
   .mbar-item { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem; padding: .45rem .3rem; border-radius: 14px; font-size: .78rem; font-weight: 700; color: var(--navy-dark); background: rgba(30,58,95,.06); min-height: 52px; }
   .mbar-item svg { width: 20px; height: 20px; }
   #mbarMsg svg { color: #0866FF; }

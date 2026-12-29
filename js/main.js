@@ -10,7 +10,7 @@ const ACADEMY = {
   hours: "Mon–Sun · 08:00–22:00", hoursKm: "ថ្ងៃច័ន្ទ–ថ្ងៃអាទិត្យ · ម៉ោង ៨:០០–២២:០០",
   facebook: "",                        // TODO: full Facebook page link. Left empty, the icon is hidden
   tiktok: "",                          // TODO: full TikTok profile link. Left empty, the icon is hidden
-  messenger: "istemacademykh",         // TODO (preview): confirm the Facebook page username for m.me links
+  messenger: "",                       // TODO: Facebook page username for m.me links. Left empty, the Messenger button is hidden
 };
 
 
@@ -145,7 +145,8 @@ document.addEventListener("DOMContentLoaded", () => {
 function setupMbar() {
   const bar = $("#mbar");
   if (!bar) return;
-  $("#mbarMsg").href = `https://m.me/${ACADEMY.messenger}`;
+  if (ACADEMY.messenger) $("#mbarMsg").href = `https://m.me/${ACADEMY.messenger}`;
+  else { $("#mbarMsg").remove(); bar.classList.add("no-msg"); }
   const tg = $("#mbarTg");
   const refresh = () => { tg.href = `https://t.me/${ACADEMY.telegram}?text=${encodeURIComponent(lang() === "km" ? "សួស្តី iSTEM Academy! ខ្ញុំចង់កក់ថ្នាក់សាកល្បងឥតគិតថ្លៃ។" : "Hello iSTEM Academy! I'd like to book a free trial class.")}`; };
   refresh();
